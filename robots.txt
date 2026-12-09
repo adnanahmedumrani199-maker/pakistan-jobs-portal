@@ -1,0 +1,4 @@
+# Note: on a GitHub Pages project subpath this file is informational; search engines read robots.txt only at the domain root.
+User-agent: *
+Allow: /
+Sitemap: https://adnanahmedumrani199-maker.github.io/pakistan-jobs-portal/sitemap.xml
